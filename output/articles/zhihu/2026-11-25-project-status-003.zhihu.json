@@ -1,0 +1,31 @@
+{
+  "schema": "nerve.platform/v1",
+  "platform": "zhihu",
+  "title": "项目当前状态以及后续优化",
+  "slug": "project-status-003",
+  "date": "2026-11-25",
+  "series": "杂灵根散修录",
+  "category": "杂项",
+  "summary": "把项目现状压成三句，再列四条后续优化：多数据源、策略与参数解耦、部署形态、写作 agent 的调教。",
+  "topics": [
+    "独立思考",
+    "个人成长",
+    "效率工具"
+  ],
+  "cover": "output\\articles\\covers\\cover-misc-2.35x1.png",
+  "source": "C:\\AI_workspace\\wechat_writing\\articles\\[杂项_003] 2026-11-25-project-status-003.md",
+  "source_sha256": "624cac66cb522040246ca58e40eb3066e4bac7113a6ce68bcef5d59a7bbf37b4",
+  "body_sha256": "f363347deaae2a164b4e414641aaac4da6a7b594eddcfdbf12a04160d2b6a71f",
+  "exported_at": "2026-11-29T09:08:27+08:00",
+  "status": "published",
+  "canonical": "https://zhuanlan.zhihu.com/p/2109588622227797169",
+  "published_at": "2026-11-27",
+  "published": true,
+  "publish_api": "absent",
+  "compliance": {
+    "ok": true,
+    "disclaimer_version": "disclaimer-2026-11-v2",
+    "violations": []
+  },
+  "notes": "知乎发布：2026-11-27"
+}

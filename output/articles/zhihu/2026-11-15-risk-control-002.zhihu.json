@@ -17,14 +17,15 @@
   "source_sha256": "8e67bc5ee545c8327b034f4ee825b3828e82f68e79a15ebd598e23f1c12b1802",
   "body_sha256": "4be74ec0ce3a07300930feddbafd1f0c9f1ca291460b28cdaf0f835be918ab68",
   "exported_at": "2026-11-25T10:20:38+08:00",
-  "status": "exported",
-  "canonical": null,
-  "published_at": null,
-  "published": false,
+  "status": "published",
+  "canonical": "https://zhuanlan.zhihu.com/p/2108872043546649637",
+  "published_at": "2026-11-25",
+  "published": true,
   "publish_api": "absent",
   "compliance": {
     "ok": true,
     "disclaimer_version": "disclaimer-2026-11-v2",
     "violations": []
-  }
+  },
+  "notes": "知乎发布：2026-11-25"
 }

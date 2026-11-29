@@ -1,0 +1,31 @@
+{
+  "schema": "nerve.platform/v1",
+  "platform": "zhihu",
+  "title": "周末复盘：几个方向的后续判断",
+  "slug": "weekend-review-002",
+  "date": "2026-11-28",
+  "series": "杂灵根散修录",
+  "category": "市场复盘",
+  "summary": "A 股、美股、黄金、债券与 REITs 六个方向的方向判断，每条写清依据与失效条件。",
+  "topics": [
+    "宏观经济",
+    "金融市场",
+    "市场分析"
+  ],
+  "cover": "output\\articles\\covers\\cover-market-2.35x1.png",
+  "source": "C:\\AI_workspace\\wechat_writing\\articles\\[市场复盘_002] 2026-11-28-weekend-review-002.md",
+  "source_sha256": "144136451d9f52629ee9d6f5c5c583afae58a62fd01d6fce6fa494db5df82129",
+  "body_sha256": "6a2b139112238457db6d55c3920d1ad3def1ca0c55316141301a694d60e4ace3",
+  "exported_at": "2026-11-29T09:08:27+08:00",
+  "status": "published",
+  "canonical": "https://zhuanlan.zhihu.com/p/2110298199449658871",
+  "published_at": "2026-11-29",
+  "published": true,
+  "publish_api": "absent",
+  "compliance": {
+    "ok": true,
+    "disclaimer_version": "disclaimer-2026-11-v2",
+    "violations": []
+  },
+  "notes": "知乎发布：2026-11-29"
+}
